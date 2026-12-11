@@ -2,7 +2,7 @@
 
 Links worth keeping in version control.
 
-## Best Practices 
+## Conventions
 - [Design Stamina Hypothesis](https://martinfowler.com/bliki/DesignStaminaHypothesis.html)
 - [Strangler Pattern](https://martinfowler.com/bliki/StranglerFigApplication.html)
 - [Refactoring Patterns](https://refactoring.guru/refactoring)
@@ -11,11 +11,10 @@ Links worth keeping in version control.
 - [Conventional Commits](https://www.conventionalcommits.org/)
 - [Semantic Line Breaks](https://sembr.org/)
 
-## Learning Resources 
+## References
 - [Learn X in Y Minutes](https://learnxinyminutes.com/)
-- [Real Python](https://realpython.com/)
-- [Structy](https://structy.net/)
-- [Neetcode](https://neetcode.io/)
+- [Laws of Software Engineering](https://lawsofsoftwareengineering.com/)
+- [Laws of UX](https://lawsofux.com/)
 
 ## Videos
 - [Mother of all demos](https://www.youtube.com/watch?v=B6rKUf9DWRI)
@@ -27,4 +26,3 @@ Links worth keeping in version control.
 
 ## Humor
 - [/r/ProgrammerHumor](https://www.reddit.com/r/ProgrammerHumor/)
-- [Laws of Software](https://www.laws-of-software.com/)
